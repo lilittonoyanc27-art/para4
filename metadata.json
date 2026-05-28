@@ -1,0 +1,6 @@
+{
+  "name": "Español Aventura: Pasados",
+  "description": "An interactive Spanish past tenses learning app for Armenian children featuring voice quizzes and 6 multi-player competitive games.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
